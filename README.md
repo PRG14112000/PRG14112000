@@ -1,6 +1,6 @@
-<div align="center">
+<!-- <div align="center">
 
-<!-- # PRATIK GUPTA -->
+
 # 💫 Hi 👋, I'm Pratik Gupta
 
 **A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast**
@@ -17,13 +17,12 @@ Hyderabad, India
 
 </div>
 
-<!-- Snake Game Repo View -->
 
 ## GitHub Commit Status
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+</div> -->
 
 <!-- ## Projects
 
@@ -33,10 +32,10 @@ Hyderabad, India
 | **AutoQuill** | Browser extension concept for capturing, transcribing and summarizing online meetings. | HTML, CSS, JavaScript, Python | [GitHub](https://github.com/PRG14112000/Auto_Quill) |
 | **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL to be Made Public | -->
 
-## Connect
+<!-- ## Connect -->
 <!-- [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)  -->
 
-- [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119)
+<!-- - [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119)
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-gupta-prof)
 - [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/the_emerging_gupta)
 - [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/pratik.gupta.969300)
@@ -61,11 +60,11 @@ Hyderabad, India
 [![Oracle Certified Java SE 8 Programmer](https://img.shields.io/badge/Oracle-Java%20SE%208%20Programmer-F80000?logo=oracle&logoColor=white)](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1D8FA33A372CEE2411B993A119A5C1DC2E249141B52C928B172FF921CC4F60FB)
 [![Virtusa IntelliOps Hackathon - 1st Runner-Up](https://img.shields.io/badge/Virtusa-IntelliOps%20Hackathon%20Runner--Up-success?logo=hackaday&logoColor=white)](#)
 [![Jatayu Explorer Award](https://img.shields.io/badge/Jatayu%20Season%20II-Explorer%20Award-blue?logo=rocket&logoColor=white)](#)
-
+ -->
 
 ---
 
-### ✍️ Dev Quote
+<!-- ### ✍️ Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ## 🏆 GitHub Trophies
@@ -80,7 +79,134 @@ Hyderabad, India
 
 ---
 
-<sub>Animated artwork uses self-contained SVG, CSS and SMIL. The source images and fonts are embedded in each SVG. No external asset requests are made by the SVGs. Motion respects reduced-motion preferences. Font notices are in <code>licenses/</code>.</sub>
+<sub>Animated artwork uses self-contained SVG, CSS and SMIL. The source images and fonts are embedded in each SVG. No external asset requests are made by the SVGs. Motion respects reduced-motion preferences. Font notices are in <code>licenses/</code>.</sub> -->
+
+
+ <div align="center">
+
+# PRATIK GUPTA
+
+### SOFTWARE DEVELOPMENT ENGINEER · FULL STACK DEVELOPER
+
+**Building reliable systems. Designing scalable solutions.**
+
+Hyderabad, India · Virtusa Consulting Services Private Limited
+
+<img src="assets/hero.svg?v=1" alt="Pratik Gupta — animated introduction" width="100%">
+
+<img src="assets/about-life.svg?v=1" alt="About Pratik and badminton interests" width="100%">
+
+</div>
+
+---
+
+## 01 / ABOUT ME
+
+Software Development Engineer at **Virtusa Consulting Services Private Limited**, passionate about building reliable, scalable software solutions and continuously improving technical skills through hands-on development.
+
+I enjoy working across backend engineering, distributed systems, cloud technologies and modern frontend development.
+
+<img src="assets/id-dashboard.svg?v=1" alt="Pratik Gupta developer identity card" width="100%">
+
+---
+
+## 02 / TECHNOLOGY STACK
+
+<img src="assets/stack.svg?v=1" alt="Technology stack and animated technology orbits" width="100%">
+
+**Core technologies**
+
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, JavaScript |
+| Backend | Spring Boot |
+| Frontend | React, HTML, CSS |
+| Messaging | Apache Kafka, RabbitMQ |
+| Cloud | Microsoft Azure, AWS |
+| DevOps | Docker |
+
+---
+
+## 03 / SELECTED PROJECTS
+
+| Project | Overview | Technology |
+|---|---|---|
+| **Companylyzer** | Streamlines business-resolution creation and provides relevant company, officer and filing details. | React, Python, HTML, CSS, JavaScript |
+| **AutoQuill** | Browser extension for capturing, transcribing and summarizing online meetings. | Python, JavaScript, HTML, CSS |
+| **Shoppers Den** | Distributed microservices solution for order management, inventory and notifications. | Java, React, Kafka, RabbitMQ |
+
+**Project repositories**
+
+- [Companylyzer](https://github.com/PRG14112000/project1-company-resolution)
+- [AutoQuill](https://github.com/PRG14112000/Auto_Quill)
+- Shoppers Den — repository link not yet provided.
+
+---
+
+## 04 / CERTIFICATIONS & ACHIEVEMENTS
+
+**Microsoft Azure**
+
+- [Microsoft Cloud Fundamentals](https://learn.microsoft.com/en-us/users/pratikgupta-4305/credentials/b616a107a70b01a1)
+- [Microsoft AI Fundamentals](https://learn.microsoft.com/en-us/users/pratikgupta-0033/credentials/ca736a192fef17e2)
+
+**Oracle**
+
+- [Oracle Certified Java SE 8 Programmer](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1D8FA33A372CEE2411B993A119A5C1DC2E249141B52C928B172FF921CC4F60FB)
+
+**Achievements**
+
+- Virtusa IntelliOps Hackathon — 1st Runner-Up
+- Jatayu Season II — Explorer Award
+
+---
+
+## 05 / CONNECT WITH ME
+
+<div align="center">
+
+<img src="assets/connect.svg?v=1" alt="Connect with Pratik Gupta" width="100%">
+
+</div>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-007BA7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-gupta-prof)
+[![GitHub](https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRG14112000)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FF2D95?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the_emerging_gupta)
+[![Facebook](https://img.shields.io/badge/FACEBOOK-007BA7?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pratik.gupta.969300)
+[![X](https://img.shields.io/badge/FOLLOW_ON_X-0A0A0A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PRG14112000)
+[![Email](https://img.shields.io/badge/EMAIL-FF2D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+**THANK YOU FOR VISITING**
+
+*Engineering ideas into reliable software.*
+
+<sub>Animated artwork uses self-contained SVG, CSS and SMIL. Original images and licensed fonts are embedded in the artwork. Font notices and asset attribution are available in the repository.</sub>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <!-- # 💫 Hi 👋, I'm Pratik Gupta -->
