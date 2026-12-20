@@ -1,3 +1,44 @@
+<div align="center">
+
+# PRATIK GUPTA
+
+**Software Development Engineer · Virtusa Consulting Services Private Limited**  
+Hyderabad, India
+
+<img src="assets/hero.svg?v=1" alt="Pratik Gupta — animated introduction" width="100%">
+
+<img src="assets/about-life.svg?v=1" alt="About, capabilities and badminton interest" width="100%">
+
+<img src="assets/stack.svg?v=1" alt="Technology stack" width="100%">
+
+<img src="assets/id-dashboard.svg?v=1" alt="Animated developer identity card" width="100%">
+
+<img src="assets/connect.svg?v=1" alt="Connect with Pratik Gupta" width="100%">
+
+</div>
+
+## Projects
+
+| Project | Description | Technology | Repository |
+|---|---|---|---|
+| **Companylyzer** | Streamlines business-resolution creation and surfaces relevant company, officer and filing details. | HTML, CSS, JavaScript, React, Python | [GitHub](https://github.com/PRG14112000/project1-company-resolution) |
+| **AutoQuill** | Browser extension concept for capturing, transcribing and summarizing online meetings. | HTML, CSS, JavaScript, Python | [GitHub](https://github.com/PRG14112000/Auto_Quill) |
+| **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL not supplied |
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/pratik-gupta-prof)
+- [GitHub](https://github.com/PRG14112000)
+- [Instagram](https://www.instagram.com/the_emerging_gupta)
+- [Facebook](https://www.facebook.com/pratik.gupta.969300)
+- [X / Twitter](https://x.com/PRG14112000)
+- [Email](mailto:pratikgupta.prof.main@gmail.com)
+
+---
+
+<sub>Animated artwork uses self-contained SVG, CSS and SMIL. The source images and fonts are embedded in each SVG. No external asset requests are made by the SVGs. Motion respects reduced-motion preferences. Font notices are in <code>licenses/</code>.</sub>
+
+
 # 💫 Hi 👋, I'm Pratik Gupta
 *A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast*
 
