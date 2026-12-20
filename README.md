@@ -1,7 +1,9 @@
 <div align="center">
 
-# PRATIK GUPTA
+<!-- # PRATIK GUPTA -->
+# 💫 Hi 👋, I'm Pratik Gupta
 
+**A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast**
 **Software Development Engineer · Virtusa Consulting Services Private Limited**  
 Hyderabad, India
 
@@ -17,17 +19,24 @@ Hyderabad, India
 
 </div>
 
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 ## Projects
 
 | Project | Description | Technology | Repository |
 |---|---|---|---|
 | **Companylyzer** | Streamlines business-resolution creation and surfaces relevant company, officer and filing details. | HTML, CSS, JavaScript, React, Python | [GitHub](https://github.com/PRG14112000/project1-company-resolution) |
 | **AutoQuill** | Browser extension concept for capturing, transcribing and summarizing online meetings. | HTML, CSS, JavaScript, Python | [GitHub](https://github.com/PRG14112000/Auto_Quill) |
-| **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL not supplied |
+| **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL to be Made Public |
 
 ## Connect
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com) 
 
-- [LinkedIn](https://www.linkedin.com/in/pratik-gupta-prof)
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-gupta-prof)
 - [GitHub](https://github.com/PRG14112000)
 - [Instagram](https://www.instagram.com/the_emerging_gupta)
 - [Facebook](https://www.facebook.com/pratik.gupta.969300)
@@ -39,12 +48,12 @@ Hyderabad, India
 <sub>Animated artwork uses self-contained SVG, CSS and SMIL. The source images and fonts are embedded in each SVG. No external asset requests are made by the SVGs. Motion respects reduced-motion preferences. Font notices are in <code>licenses/</code>.</sub>
 
 
-# 💫 Hi 👋, I'm Pratik Gupta
-*A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast*
+<!-- # 💫 Hi 👋, I'm Pratik Gupta -->
+<!-- *A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast* -->
 
-Email Me 👉 ✉️ *pratikgupta.prof.main@gmail.com* For collaboration, projects, or tech discussions! 😊😊
+<!-- Email Me 👉 ✉️ *pratikgupta.prof.main@gmail.com* For collaboration, projects, or tech discussions! 😊😊 -->
 
-- 🔭 *I’m currently working on:* Scalable Java-based microservices & REST APIs
+<!-- - 🔭 *I’m currently working on:* Scalable Java-based microservices & REST APIs
 - 🌱 *I’m currently learning:* Apache Kafka, advanced Spring Boot, cloud-native DevOps
 - 👯 *I’m looking to collaborate on:* Spring Boot microservices, backend development, distributed systems
 - 🤔 *I’m looking for help with:* Optimizing Large-scale data pipelines & advanced Kafka configurations
@@ -59,18 +68,18 @@ Stay updated with the latest projects by following GitHub and following on Insta
 
 [![Pratik YouTube Channel](https://img.shields.io/badge/YouTube-Pratik%20Gupta-red?logo=youtube&logoColor=white)](Coming Soon) [![Pratik Instagram](https://img.shields.io/badge/Instagram-Pratik%20Gupta-pink?logo=instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![Pratik Facebook](https://img.shields.io/badge/Facebook-Pratik%20Gupta-blue?logo=facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Pratik Twitter](https://img.shields.io/badge/Twitter-Pratik%20Gupta-lightblue?logo=twitter&logoColor=white)](https://x.com/PRG14112000)
 
-[![](https://visitcount.itsvg.in/api?id=PRG14112000&icon=1&color=4)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=PRG14112000&icon=1&color=4)](https://visitcount.itsvg.in) -->
 
 
 <!-- Snake Game Repo View -->
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+</div> -->
 
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com) 
+<!-- ## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)  -->
 
 # 💻 Tech Stack:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
