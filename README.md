@@ -153,7 +153,7 @@ I enjoy working across backend engineering, distributed systems, cloud technolog
 
 <sub>A visual journey through my GitHub contribution activity.</sub>
 
-<img src="assets/github-snake.svg?v=1" alt="Animated snake moving across Pratik Gupta's GitHub contribution graph" width="100%">
+<img src="assets/github-snake.svg?v=2" alt="Animated snake moving across Pratik Gupta's GitHub contribution graph" width="100%">
 
 <sub>Powered by GitHub contribution activity · Automatically refreshed daily</sub>
 
