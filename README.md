@@ -34,14 +34,14 @@ Hyderabad, India
 | **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL to be Made Public |
 
 ## Connect
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com) 
+<!-- [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)  -->
 
+- [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119)
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-gupta-prof)
-- [GitHub](https://github.com/PRG14112000)
-- [Instagram](https://www.instagram.com/the_emerging_gupta)
-- [Facebook](https://www.facebook.com/pratik.gupta.969300)
-- [X / Twitter](https://x.com/PRG14112000)
-- [Email](mailto:pratikgupta.prof.main@gmail.com)
+- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/the_emerging_gupta)
+- [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/pratik.gupta.969300)
+- [![X / Twitter](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000)
+- [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)
 
 ---
 
