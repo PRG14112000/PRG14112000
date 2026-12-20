@@ -25,13 +25,13 @@ Hyderabad, India
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-## Projects
+<!-- ## Projects
 
 | Project | Description | Technology | Repository |
 |---|---|---|---|
 | **Companylyzer** | Streamlines business-resolution creation and surfaces relevant company, officer and filing details. | HTML, CSS, JavaScript, React, Python | [GitHub](https://github.com/PRG14112000/project1-company-resolution) |
 | **AutoQuill** | Browser extension concept for capturing, transcribing and summarizing online meetings. | HTML, CSS, JavaScript, Python | [GitHub](https://github.com/PRG14112000/Auto_Quill) |
-| **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL to be Made Public |
+| **Shoppers Den** | Distributed order, inventory and notification system using event-driven service communication. | React, Java, Kafka, RabbitMQ, HTML, CSS, JavaScript | Repository URL to be Made Public | -->
 
 ## Connect
 <!-- [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pratik9119) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pratik.gupta.969300) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_emerging_gupta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratik-gupta-prof) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)  -->
