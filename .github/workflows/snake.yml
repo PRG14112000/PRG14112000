@@ -1,0 +1,31 @@
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: PRG14112000
+          outputs: |
+            assets/github-snake.svg?color_snake=%23FF2D95&color_dots=%23161616,%23003B52,%23005B7A,%23007BA7,%23FF2D95
+
+      - name: Commit updated animation
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update GitHub contribution snake"
+          file_pattern: assets/github-snake.svg

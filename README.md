@@ -127,7 +127,7 @@ I enjoy working across backend engineering, distributed systems, cloud technolog
 
 ---
 
-## 03 / SELECTED PROJECTS
+<!-- ## 03 / SELECTED PROJECTS
 
 | Project | Overview | Technology |
 |---|---|---|
@@ -139,7 +139,25 @@ I enjoy working across backend engineering, distributed systems, cloud technolog
 
 - [Companylyzer](https://github.com/PRG14112000/project1-company-resolution)
 - [AutoQuill](https://github.com/PRG14112000/Auto_Quill)
-- Shoppers Den — repository link not yet provided.
+- Shoppers Den — repository link not yet provided. -->
+
+---
+
+## 03 / CONTRIBUTION ACTIVITY
+
+<!-- open-source Platane/snk generator. It supports custom snake and contribution colors -->
+
+<div align="center">
+
+**CONSISTENCY IS BUILT ONE COMMIT AT A TIME.**
+
+<sub>A visual journey through my GitHub contribution activity.</sub>
+
+<img src="assets/github-snake.svg?v=1" alt="Animated snake moving across Pratik Gupta's GitHub contribution graph" width="100%">
+
+<sub>Powered by GitHub contribution activity · Automatically refreshed daily</sub>
+
+</div>
 
 ---
 
