@@ -15,7 +15,7 @@ Hyderabad, India
 
 <img src="assets/id-dashboard.svg?v=1" alt="Animated developer identity card" width="100%">
 
-
+</div>
 
 <!-- Snake Game Repo View -->
 
@@ -40,6 +40,8 @@ Hyderabad, India
 - [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/pratik.gupta.969300)
 - [![X / Twitter](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PRG14112000)
 - [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikgupta.prof.main@gmail.com)
+
+<div align="center">
 
 <img src="assets/connect.svg?v=1" alt="Connect with Pratik Gupta" width="100%">
 
