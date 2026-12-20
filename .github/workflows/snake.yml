@@ -18,9 +18,11 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate contribution snake
-        uses: Platane/snk@v3
+        # uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: PRG14112000
+          github_token: ${{ secrets.SNK_GITHUB_TOKEN }}
           outputs: |
             assets/github-snake.svg?color_snake=%23FF2D95&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
 
