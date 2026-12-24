@@ -90,7 +90,7 @@ Hyderabad, India
 
 **Building reliable systems. Designing scalable solutions.**
 
-Hyderabad, India · Virtusa Consulting Services Private Limited
+Hyderabad, India
 
 <img src="assets/hero.svg?v=1" alt="Pratik Gupta — animated introduction" width="100%">
 
