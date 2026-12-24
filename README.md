@@ -4,7 +4,7 @@
 # 💫 Hi 👋, I'm Pratik Gupta
 
 **A passionate Software Engineer || Java Developer || Spring Boot || Microservices || DevOps Enthusiast**
-**Software Development Engineer · Virtusa Consulting Services Private Limited**  
+**Software Development Engineer**  
 Hyderabad, India
 
 <img src="assets/hero.svg?v=1" alt="Pratik Gupta — animated introduction" width="100%">
@@ -179,7 +179,7 @@ I enjoy working across backend engineering, distributed systems, cloud technolog
 
 <!-- - Virtusa IntelliOps Hackathon — 1st Runner-Up
 - Jatayu Season II — Explorer Award -->
-- [![Virtusa IntelliOps Hackathon - 1st Runner-Up](https://img.shields.io/badge/Virtusa-IntelliOps%20Hackathon%20Runner--Up-success?logo=hackaday&logoColor=white)]
+- [![IntelliOps Hackathon - 1st Runner-Up](https://img.shields.io/badge/IntelliOps%20Hackathon%20Runner--Up-success?logo=hackaday&logoColor=white)]
 - [![Jatayu Explorer Award](https://img.shields.io/badge/Jatayu%20Season%20II-Explorer%20Award-blue?logo=rocket&logoColor=white)]
 
 ---
